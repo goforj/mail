@@ -155,7 +155,7 @@ GoForj-generated mailers already configure `WithDefaultFrom`, so their normal se
 Run `make bench` to measure all eight Mail drivers against local acceptance fixtures. Run `make bench-check` to verify source fingerprints, raw samples, and generated README medians.
 
 <!-- benchmarks:start -->
-Median of seven one-second samples, go1.24.13 darwin/arm64, Apple M4 Max, GOMAXPROCS=1. One recipient, text and HTML bodies, and a 4 KiB attachment.
+Median of seven one-second samples, go1.27.0 darwin/arm64, Apple M4 Max, GOMAXPROCS=1. One recipient, text and HTML bodies, and a 4 KiB attachment.
 
 These are local client costs, not a ranking of real provider latency or inbox delivery. API drivers use HTTP acceptance fixtures in separate processes without TLS; SMTP uses local Mailpit. Log serializes to `io.Discard`; Fake resets every 128 sends, with reset cost included. Fixture-server allocations stay outside the client measurements.
 
@@ -182,14 +182,14 @@ Throughput is the reciprocal of median send latency for a serial client, not a c
 
 | Driver | Send return | Bytes/op | Allocs/op |
 | :-- | --: | --: | --: |
-| Fake | 3.21 µs | 9,450 | 30 |
-| Log | 4.49 µs | 10,017 | 34 |
-| Mailgun | 48.64 µs | 27,509 | 230 |
-| SendGrid | 61.18 µs | 32,608 | 103 |
-| Postmark | 62.49 µs | 33,264 | 120 |
-| Resend | 66.34 µs | 33,136 | 117 |
-| SES | 114.97 µs | 106,407 | 621 |
-| SMTP | 2.49 ms | 58,859 | 317 |
+| Log | 7.40 µs | 10,192 | 34 |
+| Fake | 8.69 µs | 9,450 | 30 |
+| Mailgun | 52.53 µs | 27,415 | 222 |
+| Postmark | 55.73 µs | 33,428 | 115 |
+| SendGrid | 72.87 µs | 32,912 | 103 |
+| SES | 105.12 µs | 106,249 | 610 |
+| Resend | 162.26 µs | 33,300 | 112 |
+| SMTP | 8.22 ms | 58,850 | 316 |
 
 </details>
 
