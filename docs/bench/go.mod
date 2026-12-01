@@ -3,8 +3,8 @@ module github.com/goforj/mail/docs/bench
 go 1.24.0
 
 require (
-	github.com/goforj/mail v0.3.1
-	github.com/goforj/mail/mailses v0.3.1
+	github.com/goforj/mail v0.3.2
+	github.com/goforj/mail/mailses v0.3.2
 )
 
 require (
