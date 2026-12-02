@@ -51,6 +51,42 @@ go get github.com/goforj/mail
 
 ## Quick Start
 
+### Try it with the in-memory driver
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"log"
+
+	"github.com/goforj/mail"
+	"github.com/goforj/mail/mailfake"
+)
+
+// main records a welcome email locally.
+func main() {
+	// Record deliveries in memory so the example can run without an SMTP server.
+	driver := mailfake.New()
+	mailer := mail.New(driver, mail.WithDefaultFrom("no-reply@example.com", "Example"))
+
+	if err := mailer.Message().
+		To("alice@example.com", "Alice").
+		Subject("Welcome").
+		Text("Thanks for signing up.").
+		Send(context.Background()); err != nil {
+		log.Fatal(err)
+	}
+	fmt.Println("Messages sent:", driver.SentCount())
+	// Output: Messages sent: 1
+}
+```
+
+### Send through SMTP
+
+Use your SMTP server and credentials to deliver the message.
+
 ```go
 package main
 
