@@ -11,7 +11,10 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <a href="https://github.com/goforj/mail/actions/workflows/ci.yml"><img src="https://github.com/goforj/mail/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://golang.org"><img src="https://img.shields.io/badge/go-1.24+-blue?logo=go" alt="Go version"></a>
-  <img src="https://img.shields.io/github/v/tag/goforj/mail?label=version&sort=semver&filter=%21mailses%2A" alt="Latest tag">
+  <!-- goforj:release-badges:start -->
+<img src="https://img.shields.io/github/v/tag/goforj/mail?label=version&sort=semver&filter=%21mailses%2A" alt="Latest tag">
+  <a href="https://github.com/goforj/mail/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgoforj%2Fmail%2Frelease-badges%2Frelease.json&amp;query=%24.count&amp;label=releases&amp;color=blue" alt="Published GitHub release count"></a>
+<!-- goforj:release-badges:end -->
   <a href="https://codecov.io/gh/goforj/mail"><img src="https://codecov.io/gh/goforj/mail/graph/badge.svg?token=PJJVA66P5X" alt="Codecov"></a>
 <!-- test-count:embed:start -->
 <img src="https://img.shields.io/badge/unit_tests-118-brightgreen" alt="Unit tests (executed count)">
@@ -28,10 +31,7 @@
 <img src="https://img.shields.io/badge/mailses-93.0%25-4c9a2a" alt="mailses coverage">
 <img src="https://img.shields.io/badge/mailsmtp-88.4%25-4c9a2a" alt="mailsmtp coverage">
 <!-- package-coverage:embed:end -->
-<!-- goforj:release-badges:start -->
-  <a href="https://github.com/goforj/mail/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgoforj%2Fmail%2Frelease-badges%2Frelease.json&amp;query=%24.count&amp;label=releases&amp;color=blue" alt="Published GitHub release count"></a>
-  <a href="https://github.com/goforj/mail/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgoforj%2Fmail%2Frelease-badges%2Frelease.json&amp;query=%24.display&amp;label=latest&amp;color=blue" alt="Latest published release or module tag"></a>
-<!-- goforj:release-badges:end -->
+
 </p>
 
 <!-- goforj:navigation:start -->
