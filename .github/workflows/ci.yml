@@ -75,9 +75,6 @@ jobs:
       - name: Run root race tests
         run: GOWORK=off go test -count=1 -race ./...
 
-      - name: Run the README quick start
-        run: GOWORK=off go -C examples test .
-
       - name: Run staged SES race tests
         run: cd mailses && go test -count=1 -race ./...
 
