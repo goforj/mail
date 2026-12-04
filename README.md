@@ -79,7 +79,7 @@ func main() {
 		log.Fatal(err)
 	}
 	fmt.Println("Messages sent:", driver.SentCount())
-	// Output: Messages sent: 1
+	// Messages sent: 1
 }
 ```
 
