@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestAPIErrorAndHelpers ensures Mailgun failures retain status, request identity, and unwrap behavior.

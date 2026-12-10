@@ -3,9 +3,9 @@ package mail_test
 import (
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
+	"goforj.dev/mail/mailsmtp"
 )
 
 var (

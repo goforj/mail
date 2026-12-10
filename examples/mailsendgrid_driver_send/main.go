@@ -3,8 +3,8 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsendgrid"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsendgrid"
 )
 
 // main keeps this example executable so API drift fails during compilation.

@@ -18,7 +18,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // Config configures SMTP delivery.

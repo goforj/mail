@@ -3,7 +3,7 @@ package mailsendgrid_test
 import (
 	"fmt"
 
-	"github.com/goforj/mail/mailsendgrid"
+	"goforj.dev/mail/mailsendgrid"
 )
 
 // ExampleNew demonstrates constructing a SendGrid driver from its configuration.

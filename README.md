@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pkg.go.dev/github.com/goforj/mail"><img src="https://pkg.go.dev/badge/github.com/goforj/mail.svg" alt="Go Reference"></a>
+  <a href="https://pkg.go.dev/goforj.dev/mail"><img src="https://pkg.go.dev/badge/goforj.dev/mail.svg" alt="Go Reference"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <a href="https://github.com/goforj/mail/actions/workflows/ci.yml"><img src="https://github.com/goforj/mail/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://golang.org"><img src="https://img.shields.io/badge/go-1.24+-blue?logo=go" alt="Go version"></a>
@@ -46,7 +46,7 @@
 ## Installation
 
 ```bash
-go get github.com/goforj/mail
+go get goforj.dev/mail
 ```
 
 ## Quick Start
@@ -61,8 +61,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 )
 
 // main records a welcome email locally.
@@ -94,8 +94,8 @@ import (
 	"context"
 	"log"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsmtp"
 )
 
 func main() {
@@ -231,14 +231,14 @@ Throughput is the reciprocal of median send latency for a serial client, not a c
 
 | Driver | Send return | Bytes/op | Allocs/op |
 | :-- | --: | --: | --: |
-| Fake | 2.93 µs | 9,450 | 30 |
-| Log | 4.23 µs | 10,192 | 34 |
-| Mailgun | 50.90 µs | 27,415 | 222 |
-| SendGrid | 53.45 µs | 32,913 | 103 |
-| Resend | 56.36 µs | 33,300 | 112 |
-| Postmark | 57.50 µs | 33,428 | 115 |
-| SES | 113.78 µs | 106,249 | 610 |
-| SMTP | 4.69 ms | 58,851 | 316 |
+| Fake | 5.01 µs | 9,450 | 30 |
+| Log | 10.46 µs | 10,192 | 34 |
+| Mailgun | 52.05 µs | 27,415 | 222 |
+| Postmark | 60.59 µs | 33,428 | 115 |
+| Resend | 63.41 µs | 33,300 | 112 |
+| SendGrid | 67.25 µs | 32,913 | 103 |
+| SES | 212.45 µs | 106,251 | 610 |
+| SMTP | 4.70 ms | 58,851 | 316 |
 
 </details>
 

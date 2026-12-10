@@ -11,8 +11,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/internal/mailhttp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/internal/mailhttp"
 )
 
 const defaultEndpoint = "https://api.postmarkapp.com/email"

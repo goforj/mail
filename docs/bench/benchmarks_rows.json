@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-01T21:42:25.048Z",
+    "captured_at": "2026-12-10T22:06:45.151Z",
     "go_version": "go version go1.27.0 darwin/arm64",
     "goos": "darwin",
     "goarch": "arm64",
@@ -8,7 +8,7 @@
     "gomaxprocs": 1,
     "sample_count": 7,
     "benchmark_time": "1s",
-    "library_revision": "b4ee5b4bfc20cd86be5894a3188a29d4d1bd19ee",
+    "library_revision": "be5eee349cbf47b1f4bd27893e20f5ca52294eac",
     "packages": {
       "mail": "local repository source",
       "mailses": "local sibling module"
@@ -20,34 +20,34 @@
       }
     ],
     "harness_sha256": {
-      "mail_test.go": "d8f20bf97e47c482f535cf8b19b2a431249ce8f5e3d77c6efd1810f67cb6ac1a",
+      "mail_test.go": "be091a38e2e649f9d2024b85e46aa4763d1b842f9bfedbd6e33d5b38586a8be2",
       "fixture_test.go": "0e4162f13ebe94f3d32edc10b7a72be9af326f07ee34e15b7a91db4e8a843c24",
-      "go.mod": "d90063c01c28b8b4854b94facde2465883de1a3a0410fe83e9264b4d22b38557",
+      "go.mod": "aaee162430d3db9febab96c8825cc6f412d4235d6520a88a95ebec594a84aaf1",
       "go.sum": "0572092a15c05c46b8322e3537d54a8eccac9285d2659cee3a10e691d01dbd21",
       "run.mjs": "3615df8d8b418995e87a2fb2313618c2512a77dc9304b9d70c8bea020adc02a9",
       "../../builder.go": "0ca27c8ae2603cb018bdfb96fb9200decbf1e5366bf40762bd48b5752d787ce8",
       "../../doc.go": "5f6064c953209f0e5fd855bc26f23d8afa1242e5a74b6ce3151699d0bbf8ef16",
-      "../../go.mod": "011b3f59c890368174b48db93e652e69dcf4f482d57da6aff55a11756e6176ec",
+      "../../go.mod": "ffeb4ba12d09859d167444d2c1614e157a1a9da42b6376436e1e76adbe578842",
       "../../go.sum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "../../internal/mailhttp/http.go": "b670648fd79ac40a676720f827df65c1736f11f2ccde0a6859274ac1d65a559e",
       "../../mailfake/doc.go": "e4da99b9d6a687ae0d37472600632cc6f10e67a5e8b8f858e7ebb27b155f9e99",
-      "../../mailfake/fake.go": "0f62008a1373b8f8d8d91ad295d8747d59208047669856d8ebba501a4286c6be",
+      "../../mailfake/fake.go": "da9b17e1f8631b2ac1052e7740876617ffe80e1514afab0044118aa1a193bdb7",
       "../../maillog/doc.go": "ed99f39cafa1c101c61e062dcda0eaa1415488c4451bd6cb45e14231f75478c3",
-      "../../maillog/log.go": "c3c0d486911700dc4e83b271416876f4a601e57cda5b787851f41bd2e34642a2",
+      "../../maillog/log.go": "c94b8c0b44ec7dcb22d6075b96a844484106fd273ad18d127ff7fc1b3e106db1",
       "../../mailmailgun/doc.go": "5415811de897668a9d126644668b0b80123d0009605fda1ca693f5aaa7e83d4e",
-      "../../mailmailgun/mailgun.go": "335f7873d1599a760c280e40fd96ab73e43b78514bb888077de3af3b414c65eb",
+      "../../mailmailgun/mailgun.go": "fff86fd63ae2102e78cea29105d28575fde711a76280adf9e23e087ad78656f7",
       "../../mailpostmark/doc.go": "e0f297ee109fc5a62dcf73c9f69d49ac90fa1944adbfc7b1f28b2762cc483592",
-      "../../mailpostmark/postmark.go": "254c19833bd1da86e7d4f28df671169e0d3d732ec6a737ee837fa25232098187",
+      "../../mailpostmark/postmark.go": "890814eb555bf1b0fab5f249825c87cce178f3ff4f84eb80b2fb533e18f17ad3",
       "../../mailresend/doc.go": "fab3b68ad5baa1a14c1cd0f8dee825c2973600d96f4afe6fddd97b0230a1b895",
-      "../../mailresend/resend.go": "d0c1d4fac4a6a475d899703668a46fc66d88ae54db3328e0dc01ac3f63cdd182",
+      "../../mailresend/resend.go": "1a1e1f81d7e2e9d5bce84415b0fd02639e59a37fd018c63f0cbf0bd4f7f8f35f",
       "../../mailsendgrid/doc.go": "d0e8bf94f0e30a31ce07370aa239ec7ef814b1e9f1ee414f0cfcd9b2b1630acf",
-      "../../mailsendgrid/sendgrid.go": "febe1669755a32ac22bea20e68a551ff712770a9e265c05a00384e9c7430b90f",
+      "../../mailsendgrid/sendgrid.go": "0b9d136efde15d90f2e2a7fdd8c2ed7eb37e82db6e5a365b84b3a72eba59d0e4",
       "../../mailses/doc.go": "03e3c6dbd7379e94a068489c65c669d7d341083b60a0314ba34e951f1c84e136",
-      "../../mailses/go.mod": "57521416614f71813a37a5f242847df196d8fc3b77b726e27a2a24c47c7c37e2",
-      "../../mailses/go.sum": "e49224f3e7f0e74fae4bfb32d98825f0b101d19b9a20bebbd89cb857cc607230",
-      "../../mailses/ses.go": "7593a87f6992da5599dd7cb0097048ef0722945a0c2ea0324af9435a9db3bc2e",
+      "../../mailses/go.mod": "2854f42c7c59195199756ef8867cb3f2e373e82d7824fad7727b14dac7f8a0d9",
+      "../../mailses/go.sum": "d2825e00412c8acaf7c4b6b0d84a215ee0db16d63e173a8d4eebe5bd22dcf1f3",
+      "../../mailses/ses.go": "57ad9409f559d5c0874106560fe9271bc14a9349140b0305bdf169c1c6e91016",
       "../../mailsmtp/doc.go": "cb459c0284b67942cb0cd9e154c66a86b3046a98d397fd4dc11116f72ba9dcdc",
-      "../../mailsmtp/smtp.go": "a28a0e226b9594a4b9795b031db21a90022f95f762da74f4bacebb0dc833f9ab",
+      "../../mailsmtp/smtp.go": "7f31963fcae550d7981bea99f3cec20a19a998e22f4a284881cfe7ed90f0a0bb",
       "../../manager.go": "eb0b267b1a889de508b1d7c0c20e2e3c201ce2353793e41a1dd3df62ba8d1fd2",
       "../../message.go": "c3cac4cd54deb0610fdaa249b7524a0cb28f357a77639171a494607969bffeb2"
     },
@@ -57,448 +57,448 @@
     {
       "family": "mail",
       "driver": "smtp",
-      "iterations": 219,
-      "ns_op": 4970139,
+      "iterations": 314,
+      "ns_op": 4023641,
       "bytes_op": 58851,
       "allocs_op": 316
     },
     {
       "family": "mail",
       "driver": "smtp",
-      "iterations": 247,
-      "ns_op": 4979863,
+      "iterations": 301,
+      "ns_op": 4836663,
       "bytes_op": 58851,
       "allocs_op": 316
     },
     {
       "family": "mail",
       "driver": "smtp",
-      "iterations": 355,
-      "ns_op": 4434359,
-      "bytes_op": 58851,
-      "allocs_op": 316
-    },
-    {
-      "family": "mail",
-      "driver": "smtp",
-      "iterations": 243,
-      "ns_op": 4319317,
+      "iterations": 462,
+      "ns_op": 2984732,
       "bytes_op": 58850,
       "allocs_op": 316
     },
     {
       "family": "mail",
       "driver": "smtp",
-      "iterations": 253,
-      "ns_op": 4868340,
+      "iterations": 296,
+      "ns_op": 4245019,
+      "bytes_op": 58851,
+      "allocs_op": 316
+    },
+    {
+      "family": "mail",
+      "driver": "smtp",
+      "iterations": 176,
+      "ns_op": 7699328,
+      "bytes_op": 58851,
+      "allocs_op": 316
+    },
+    {
+      "family": "mail",
+      "driver": "smtp",
+      "iterations": 160,
+      "ns_op": 7452773,
       "bytes_op": 58850,
       "allocs_op": 316
     },
     {
       "family": "mail",
       "driver": "smtp",
-      "iterations": 266,
-      "ns_op": 4029410,
-      "bytes_op": 58851,
-      "allocs_op": 316
-    },
-    {
-      "family": "mail",
-      "driver": "smtp",
-      "iterations": 325,
-      "ns_op": 4691774,
+      "iterations": 238,
+      "ns_op": 4697611,
       "bytes_op": 58851,
       "allocs_op": 316
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21400,
-      "ns_op": 55695,
+      "iterations": 23494,
+      "ns_op": 50541,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21262,
-      "ns_op": 56364,
+      "iterations": 22336,
+      "ns_op": 70632,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21097,
-      "ns_op": 56609,
+      "iterations": 13330,
+      "ns_op": 104489,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21918,
-      "ns_op": 54866,
+      "iterations": 18126,
+      "ns_op": 73889,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21561,
-      "ns_op": 55195,
+      "iterations": 20948,
+      "ns_op": 59414,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 21519,
-      "ns_op": 56738,
+      "iterations": 19618,
+      "ns_op": 60819,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "resend",
-      "iterations": 19027,
-      "ns_op": 59539,
+      "iterations": 18368,
+      "ns_op": 63407,
       "bytes_op": 33300,
       "allocs_op": 112
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 21286,
-      "ns_op": 70693,
+      "iterations": 14415,
+      "ns_op": 73454,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 12774,
-      "ns_op": 87104,
+      "iterations": 22749,
+      "ns_op": 52438,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 20302,
-      "ns_op": 57497,
+      "iterations": 10000,
+      "ns_op": 202999,
+      "bytes_op": 33429,
+      "allocs_op": 115
+    },
+    {
+      "family": "mail",
+      "driver": "postmark",
+      "iterations": 16918,
+      "ns_op": 64670,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 21469,
-      "ns_op": 56258,
+      "iterations": 21576,
+      "ns_op": 58513,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 19504,
-      "ns_op": 60602,
+      "iterations": 19627,
+      "ns_op": 60593,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "postmark",
-      "iterations": 20457,
-      "ns_op": 56574,
-      "bytes_op": 33428,
-      "allocs_op": 115
-    },
-    {
-      "family": "mail",
-      "driver": "postmark",
-      "iterations": 21910,
-      "ns_op": 54722,
+      "iterations": 20973,
+      "ns_op": 57838,
       "bytes_op": 33428,
       "allocs_op": 115
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23624,
-      "ns_op": 50895,
+      "iterations": 22707,
+      "ns_op": 52051,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23942,
-      "ns_op": 49774,
+      "iterations": 22976,
+      "ns_op": 51934,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23121,
-      "ns_op": 51362,
+      "iterations": 23078,
+      "ns_op": 51461,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 22818,
-      "ns_op": 51916,
+      "iterations": 22256,
+      "ns_op": 52317,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23571,
-      "ns_op": 50269,
+      "iterations": 24016,
+      "ns_op": 49641,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23515,
-      "ns_op": 51420,
+      "iterations": 14374,
+      "ns_op": 108084,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "mailgun",
-      "iterations": 23498,
-      "ns_op": 50773,
+      "iterations": 13544,
+      "ns_op": 134674,
       "bytes_op": 27415,
       "allocs_op": 222
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 21400,
-      "ns_op": 55427,
-      "bytes_op": 32912,
-      "allocs_op": 103
-    },
-    {
-      "family": "mail",
-      "driver": "sendgrid",
-      "iterations": 21733,
-      "ns_op": 53451,
+      "iterations": 20046,
+      "ns_op": 67251,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 23722,
-      "ns_op": 50006,
+      "iterations": 14487,
+      "ns_op": 78274,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 24582,
-      "ns_op": 48899,
+      "iterations": 21272,
+      "ns_op": 58026,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 24684,
-      "ns_op": 49973,
+      "iterations": 20992,
+      "ns_op": 56871,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 15522,
-      "ns_op": 92832,
+      "iterations": 19276,
+      "ns_op": 74706,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "sendgrid",
-      "iterations": 18859,
-      "ns_op": 60689,
+      "iterations": 18828,
+      "ns_op": 72442,
+      "bytes_op": 32913,
+      "allocs_op": 103
+    },
+    {
+      "family": "mail",
+      "driver": "sendgrid",
+      "iterations": 16684,
+      "ns_op": 67231,
       "bytes_op": 32913,
       "allocs_op": 103
     },
     {
       "family": "mail",
       "driver": "ses",
-      "iterations": 10917,
-      "ns_op": 109736,
-      "bytes_op": 106249,
-      "allocs_op": 610
-    },
-    {
-      "family": "mail",
-      "driver": "ses",
-      "iterations": 9625,
-      "ns_op": 117874,
-      "bytes_op": 106249,
-      "allocs_op": 610
-    },
-    {
-      "family": "mail",
-      "driver": "ses",
-      "iterations": 9734,
-      "ns_op": 113775,
-      "bytes_op": 106249,
+      "iterations": 7424,
+      "ns_op": 165769,
+      "bytes_op": 106251,
       "allocs_op": 610
     },
     {
       "family": "mail",
       "driver": "ses",
       "iterations": 10000,
-      "ns_op": 115210,
+      "ns_op": 130320,
+      "bytes_op": 106250,
+      "allocs_op": 610
+    },
+    {
+      "family": "mail",
+      "driver": "ses",
+      "iterations": 10000,
+      "ns_op": 142598,
       "bytes_op": 106249,
       "allocs_op": 610
     },
     {
       "family": "mail",
       "driver": "ses",
-      "iterations": 9678,
-      "ns_op": 124840,
-      "bytes_op": 106249,
+      "iterations": 5262,
+      "ns_op": 212454,
+      "bytes_op": 106257,
       "allocs_op": 610
     },
     {
       "family": "mail",
       "driver": "ses",
-      "iterations": 9860,
-      "ns_op": 105382,
-      "bytes_op": 106249,
+      "iterations": 2114,
+      "ns_op": 509492,
+      "bytes_op": 106256,
       "allocs_op": 610
     },
     {
       "family": "mail",
       "driver": "ses",
-      "iterations": 9182,
-      "ns_op": 109183,
+      "iterations": 4413,
+      "ns_op": 1211766,
+      "bytes_op": 106274,
+      "allocs_op": 610
+    },
+    {
+      "family": "mail",
+      "driver": "ses",
+      "iterations": 470,
+      "ns_op": 2144047,
       "bytes_op": 106248,
       "allocs_op": 610
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 278173,
-      "ns_op": 4382,
+      "iterations": 59019,
+      "ns_op": 17596,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 276523,
-      "ns_op": 4289,
+      "iterations": 163293,
+      "ns_op": 8283,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 275862,
-      "ns_op": 4198,
+      "iterations": 265941,
+      "ns_op": 6388,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 286153,
-      "ns_op": 4246,
+      "iterations": 234596,
+      "ns_op": 5455,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 283564,
-      "ns_op": 4227,
+      "iterations": 20562,
+      "ns_op": 49529,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 288380,
-      "ns_op": 4098,
+      "iterations": 222214,
+      "ns_op": 23609,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "log",
-      "iterations": 300612,
-      "ns_op": 3981,
+      "iterations": 166686,
+      "ns_op": 10460,
       "bytes_op": 10192,
       "allocs_op": 34
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 426820,
-      "ns_op": 2751,
+      "iterations": 263742,
+      "ns_op": 6295,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 439497,
-      "ns_op": 3047,
+      "iterations": 382659,
+      "ns_op": 3363,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 405836,
-      "ns_op": 3045,
+      "iterations": 384182,
+      "ns_op": 3568,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 439020,
-      "ns_op": 2756,
+      "iterations": 274602,
+      "ns_op": 4220,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 443950,
-      "ns_op": 2998,
+      "iterations": 219176,
+      "ns_op": 5009,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 385731,
-      "ns_op": 2926,
+      "iterations": 283500,
+      "ns_op": 12650,
       "bytes_op": 9450,
       "allocs_op": 30
     },
     {
       "family": "mail",
       "driver": "fake",
-      "iterations": 414925,
-      "ns_op": 2780,
+      "iterations": 281754,
+      "ns_op": 9690,
       "bytes_op": 9450,
       "allocs_op": 30
     }

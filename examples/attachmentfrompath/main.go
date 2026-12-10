@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 	"os"
 )
 

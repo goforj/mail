@@ -3,7 +3,7 @@ package mailses_test
 import (
 	"fmt"
 
-	"github.com/goforj/mail/mailses"
+	"goforj.dev/mail/mailses"
 )
 
 // ExampleNew demonstrates constructing an SES driver with an injected client.

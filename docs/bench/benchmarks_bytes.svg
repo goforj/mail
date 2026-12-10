@@ -36,5 +36,5 @@
 <text x="154" y="448" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SES</text>
 <rect x="170" y="428" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="428" width="930" height="28" rx="5" fill="#FFC24D"/>
-<text x="1084" y="448" text-anchor="end" fill="#08070A" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">106,249 B/op</text>
+<text x="1084" y="448" text-anchor="end" fill="#08070A" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">106,251 B/op</text>
 </svg>

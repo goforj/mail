@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 MANIFEST_FILE="$ROOT_DIR/scripts/module-manifest.txt"
 EXPECTED_VERSION="${1:-}"
-MODULE_PREFIX="github.com/goforj/mail"
+MODULE_PREFIX="goforj.dev/mail"
 
 if [[ -n "$EXPECTED_VERSION" ]] && [[ ! "$EXPECTED_VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?(\+[0-9A-Za-z.-]+)?$ ]]; then
   echo "error: expected version must look like vX.Y.Z or vX.Y.Z-prerelease" >&2
@@ -32,8 +32,8 @@ list_sibling_requirements() {
   local go_mod="$1"
   awk '
     function is_sibling(path) {
-      return path == "github.com/goforj/mail" ||
-        index(path, "github.com/goforj/mail/") == 1
+      return path == "goforj.dev/mail" ||
+        index(path, "goforj.dev/mail/") == 1
     }
     $1 == "require" && $2 == "(" {
       in_require = 1
@@ -57,8 +57,8 @@ list_sibling_replacements() {
   local go_mod="$1"
   awk '
     function is_sibling(path) {
-      return path == "github.com/goforj/mail" ||
-        index(path, "github.com/goforj/mail/") == 1
+      return path == "goforj.dev/mail" ||
+        index(path, "goforj.dev/mail/") == 1
     }
     $1 == "replace" && $2 == "(" {
       in_replace = 1

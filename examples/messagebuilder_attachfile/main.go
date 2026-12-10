@@ -2,8 +2,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 	"os"
 )
 

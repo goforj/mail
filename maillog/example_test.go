@@ -5,8 +5,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/maillog"
+	"goforj.dev/mail"
+	"goforj.dev/mail/maillog"
 )
 
 // ExampleNew demonstrates constructing a structured logging mail driver.

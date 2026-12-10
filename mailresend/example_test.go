@@ -3,7 +3,7 @@ package mailresend_test
 import (
 	"fmt"
 
-	"github.com/goforj/mail/mailresend"
+	"goforj.dev/mail/mailresend"
 )
 
 // ExampleNew demonstrates constructing a Resend driver from its configuration.

@@ -8,33 +8,33 @@
 <text x="154" y="112" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Fake</text>
 <rect x="170" y="92" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="92" width="930" height="28" rx="5" fill="#A9A1B3"/>
-<text x="1084" y="112" text-anchor="end" fill="#08070A" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">341,763.5 sends/s</text>
+<text x="1084" y="112" text-anchor="end" fill="#08070A" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">199,640.65 sends/s</text>
 <text x="154" y="160" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Log</text>
 <rect x="170" y="140" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="140" width="644" height="28" rx="5" fill="#B58AE8"/>
-<text x="830" y="160" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">236,574.4 sends/s</text>
+<rect x="170" y="140" width="445" height="28" rx="5" fill="#B58AE8"/>
+<text x="631" y="160" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">95,602.29 sends/s</text>
 <text x="154" y="208" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Mailgun</text>
 <rect x="170" y="188" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="188" width="53" height="28" rx="5" fill="#FF6B85"/>
-<text x="239" y="208" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">19,648.3 sends/s</text>
-<text x="154" y="256" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SendGrid</text>
+<rect x="170" y="188" width="89" height="28" rx="5" fill="#FF6B85"/>
+<text x="275" y="208" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">19,211.93 sends/s</text>
+<text x="154" y="256" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Postmark</text>
 <rect x="170" y="236" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="236" width="51" height="28" rx="5" fill="#5FCFA8"/>
-<text x="237" y="256" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">18,708.72 sends/s</text>
+<rect x="170" y="236" width="77" height="28" rx="5" fill="#FFB454"/>
+<text x="263" y="256" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">16,503.56 sends/s</text>
 <text x="154" y="304" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Resend</text>
 <rect x="170" y="284" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="284" width="48" height="28" rx="5" fill="#7D6EE7"/>
-<text x="234" y="304" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">17,741.82 sends/s</text>
-<text x="154" y="352" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Postmark</text>
+<rect x="170" y="284" width="73" height="28" rx="5" fill="#7D6EE7"/>
+<text x="259" y="304" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">15,771.13 sends/s</text>
+<text x="154" y="352" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SendGrid</text>
 <rect x="170" y="332" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="332" width="47" height="28" rx="5" fill="#FFB454"/>
-<text x="233" y="352" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">17,392.21 sends/s</text>
+<rect x="170" y="332" width="69" height="28" rx="5" fill="#5FCFA8"/>
+<text x="255" y="352" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">14,869.67 sends/s</text>
 <text x="154" y="400" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SES</text>
 <rect x="170" y="380" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
-<rect x="170" y="380" width="24" height="28" rx="5" fill="#FFC24D"/>
-<text x="210" y="400" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">8,789.28 sends/s</text>
+<rect x="170" y="380" width="22" height="28" rx="5" fill="#FFC24D"/>
+<text x="208" y="400" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">4,706.9 sends/s</text>
 <text x="154" y="448" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SMTP</text>
 <rect x="170" y="428" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="428" width="4" height="28" rx="5" fill="#FF5E3A"/>
-<text x="190" y="448" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">213.14 sends/s</text>
+<text x="190" y="448" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">212.87 sends/s</text>
 </svg>

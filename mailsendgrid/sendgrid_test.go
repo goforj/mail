@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsendgrid"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsendgrid"
 )
 
 // TestNewRequiresAPIKey ensures SendGrid cannot be constructed without authentication.

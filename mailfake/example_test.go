@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 )
 
 // ExampleNew demonstrates constructing a concurrency-safe recording fake.

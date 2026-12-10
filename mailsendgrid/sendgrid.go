@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/internal/mailhttp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/internal/mailhttp"
 )
 
 const defaultEndpoint = "https://api.sendgrid.com/v3/mail/send"

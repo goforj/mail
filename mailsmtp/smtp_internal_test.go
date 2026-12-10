@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestNewDefaultsAndValidation ensures SMTP construction applies secure defaults and rejects incomplete transport settings.

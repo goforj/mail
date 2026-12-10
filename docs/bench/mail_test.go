@@ -15,15 +15,15 @@ import (
 	"testing"
 	"time"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
-	"github.com/goforj/mail/maillog"
-	"github.com/goforj/mail/mailmailgun"
-	"github.com/goforj/mail/mailpostmark"
-	"github.com/goforj/mail/mailresend"
-	"github.com/goforj/mail/mailsendgrid"
-	"github.com/goforj/mail/mailses"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
+	"goforj.dev/mail/maillog"
+	"goforj.dev/mail/mailmailgun"
+	"goforj.dev/mail/mailpostmark"
+	"goforj.dev/mail/mailresend"
+	"goforj.dev/mail/mailsendgrid"
+	"goforj.dev/mail/mailses"
+	"goforj.dev/mail/mailsmtp"
 )
 
 // TestMailHTTPFixtureProcess runs local provider-shaped acknowledgements in another process.

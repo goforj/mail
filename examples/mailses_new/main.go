@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/goforj/mail/mailses"
+	"goforj.dev/mail/mailses"
 )
 
 // main keeps this example executable so API drift fails during compilation.

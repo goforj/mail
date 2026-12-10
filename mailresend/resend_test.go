@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailresend"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailresend"
 )
 
 // TestNewRequiresAPIKey ensures Resend cannot be constructed without authentication.

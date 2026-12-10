@@ -6,8 +6,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 )
 
 // TestDriverSetErrorResetMessagesAndLast ensures fake state controls remain deterministic for application tests.
