@@ -20,7 +20,7 @@
 <text x="154" y="256" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SendGrid</text>
 <rect x="170" y="236" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="236" width="288" height="28" rx="5" fill="#5FCFA8"/>
-<text x="474" y="256" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">32,912 B/op</text>
+<text x="474" y="256" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">32,913 B/op</text>
 <text x="154" y="304" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">Resend</text>
 <rect x="170" y="284" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="284" width="291" height="28" rx="5" fill="#7D6EE7"/>
@@ -32,7 +32,7 @@
 <text x="154" y="400" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SMTP</text>
 <rect x="170" y="380" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="380" width="515" height="28" rx="5" fill="#FF5E3A"/>
-<text x="701" y="400" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">58,850 B/op</text>
+<text x="701" y="400" text-anchor="start" fill="#FFFFFF" font-size="18" font-family="JetBrains Mono, ui-monospace, monospace">58,851 B/op</text>
 <text x="154" y="448" text-anchor="end" fill="#A9A1B3" font-size="20" font-family="Inter, system-ui, sans-serif">SES</text>
 <rect x="170" y="428" width="930" height="28" rx="5" fill="#2C2734" stroke="#3D3349"/>
 <rect x="170" y="428" width="930" height="28" rx="5" fill="#FFC24D"/>
