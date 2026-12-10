@@ -231,14 +231,14 @@ Throughput is the reciprocal of median send latency for a serial client, not a c
 
 | Driver | Send return | Bytes/op | Allocs/op |
 | :-- | --: | --: | --: |
-| Fake | 2.93 µs | 9,450 | 30 |
-| Log | 4.23 µs | 10,192 | 34 |
-| Mailgun | 50.90 µs | 27,415 | 222 |
-| SendGrid | 53.45 µs | 32,913 | 103 |
-| Resend | 56.36 µs | 33,300 | 112 |
-| Postmark | 57.50 µs | 33,428 | 115 |
-| SES | 113.78 µs | 106,249 | 610 |
-| SMTP | 4.69 ms | 58,851 | 316 |
+| Fake | 7.20 µs | 9,450 | 30 |
+| Log | 27.62 µs | 10,192 | 34 |
+| Postmark | 85.95 µs | 33,428 | 115 |
+| Mailgun | 132.31 µs | 27,415 | 222 |
+| Resend | 171.92 µs | 33,300 | 112 |
+| SES | 239.73 µs | 106,251 | 610 |
+| SendGrid | 509.29 µs | 32,912 | 103 |
+| SMTP | 6.96 ms | 58,850 | 316 |
 
 </details>
 
