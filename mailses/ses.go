@@ -13,9 +13,9 @@ import (
 	"github.com/aws/aws-sdk-go-v2/credentials"
 	"github.com/aws/aws-sdk-go-v2/service/sesv2"
 	"github.com/aws/aws-sdk-go-v2/service/sesv2/types"
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/internal/mailhttp"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/internal/mailhttp"
+	"goforj.dev/mail/mailsmtp"
 )
 
 // Config configures Amazon SES delivery.

@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // Driver is an in-memory fake driver for tests and examples.

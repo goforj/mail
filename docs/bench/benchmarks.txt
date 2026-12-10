@@ -1,6 +1,6 @@
 goos: darwin
 goarch: arm64
-pkg: github.com/goforj/mail/docs/bench
+pkg: goforj.dev/mail/docs/bench
 cpu: Apple M4 Max
 BenchmarkMailSend/smtp         	     219	   4970139 ns/op	   58851 B/op	     316 allocs/op
 BenchmarkMailSend/smtp         	     247	   4979863 ns/op	   58851 B/op	     316 allocs/op
@@ -59,4 +59,4 @@ BenchmarkMailSend/fake         	  443950	      2998 ns/op	    9450 B/op	      30
 BenchmarkMailSend/fake         	  385731	      2926 ns/op	    9450 B/op	      30 allocs/op
 BenchmarkMailSend/fake         	  414925	      2780 ns/op	    9450 B/op	      30 allocs/op
 PASS
-ok  	github.com/goforj/mail/docs/bench	67.906s
+ok  	goforj.dev/mail/docs/bench	67.906s

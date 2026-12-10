@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsmtp"
 )
 
 // TestRenderMatchesSimpleGoldenMessage ensures the stable MIME wire format remains compatible with existing consumers.

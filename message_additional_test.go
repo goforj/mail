@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestMessageValidateBranches ensures every required address, header, body, and attachment invariant is enforced.

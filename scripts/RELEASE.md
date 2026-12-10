@@ -6,13 +6,13 @@ modules are repository tooling and must not receive release tags.
 
 ## Pre-release validation
 
-The root `v0.3.0` tag does not exist while the release is being staged, so the
+The root `v0.4.0` tag does not exist while the release is being staged, so the
 public module boundary cannot yet resolve the version required by `mailses`.
 Validate the staged source with temporary modfiles instead:
 
 ```bash
-scripts/check-published-modules.sh v0.3.0
-MAIL_LOCAL_SIBLINGS=1 MAIL_RELEASE_VERSION=v0.3.0 scripts/check-quality.sh
+scripts/check-published-modules.sh v0.4.0
+MAIL_LOCAL_SIBLINGS=1 MAIL_RELEASE_VERSION=v0.4.0 scripts/check-quality.sh
 go test -count=1 -race ./...
 (cd mailses && go test -count=1 -race ./...)
 git diff --check
@@ -25,19 +25,19 @@ unpublished tag already resolves.
 
 ## Dependency-ordered release
 
-The root tag must be published before the SES module because `mailses/v0.3.0`
+The root tag must be published before the SES module because `mailses/v0.4.0`
 imports the root module's shared HTTP and MIME implementation.
 
-1. From the reviewed, clean quality-pass commit, tag and push root `v0.3.0`:
+1. From the reviewed, clean quality-pass commit, tag and push root `v0.4.0`:
 
    ```bash
-   git tag -a v0.3.0 -m "release v0.3.0"
-   git push origin v0.3.0
+   git tag -a v0.4.0 -m "release v0.4.0"
+   git push origin v0.4.0
    ```
 2. Wait until this succeeds:
 
    ```bash
-   GOWORK=off go mod download github.com/goforj/mail@v0.3.0
+   GOWORK=off go mod download goforj.dev/mail@v0.4.0
    ```
 
 3. Resolve the real published dependency and validate without the workspace:
@@ -50,7 +50,7 @@ imports the root module's shared HTTP and MIME implementation.
      GOWORK=off go test -count=1 ./...
      GOWORK=off go test -count=1 -race ./...
    )
-   MAIL_RELEASE_VERSION=v0.3.0 scripts/check-quality.sh
+   MAIL_RELEASE_VERSION=v0.4.0 scripts/check-quality.sh
    ```
 
 4. Review and commit the checksum-only staging change. No root source or
@@ -59,25 +59,25 @@ imports the root module's shared HTTP and MIME implementation.
    ```bash
    git diff -- mailses/go.mod mailses/go.sum
    git add mailses/go.mod mailses/go.sum
-   git commit -m "chore(release): stage mailses v0.3.0 checksums"
-   git diff --exit-code v0.3.0..HEAD -- . ':(exclude)mailses/go.sum'
+   git commit -m "chore(release): stage mailses v0.4.0 checksums"
+   git diff --exit-code v0.4.0..HEAD -- . ':(exclude)mailses/go.sum'
    ```
 
-5. Tag and publish `mailses/v0.3.0` from that checksum staging commit:
+5. Tag and publish `mailses/v0.4.0` from that checksum staging commit:
 
    ```bash
-   git tag -a mailses/v0.3.0 -m "release mailses/v0.3.0"
-   git push origin mailses/v0.3.0
+   git tag -a mailses/v0.4.0 -m "release mailses/v0.4.0"
+   git push origin mailses/v0.4.0
    ```
 
 6. After both tags are visible through the public proxy, fetch and test each
    exact published module from fresh consumers:
 
    ```bash
-   scripts/check-public-release.sh v0.3.0
+   scripts/check-public-release.sh v0.4.0
    ```
 
-   This check explicitly resolves each `module@v0.3.0`; running tests from the
+   This check explicitly resolves each `module@v0.4.0`; running tests from the
    checkout alone would validate local source rather than the published tag.
    It uses a fresh module cache and the public Go proxy without direct-VCS
    fallback. Set `MAIL_RELEASE_GOPROXY` to a different proxy-only endpoint when

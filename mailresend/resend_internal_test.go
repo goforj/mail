@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestAPIErrorAndTagHelpers ensures Resend failures and tags preserve deterministic provider metadata.

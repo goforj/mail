@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pkg.go.dev/github.com/goforj/mail"><img src="https://pkg.go.dev/badge/github.com/goforj/mail.svg" alt="Go Reference"></a>
+  <a href="https://pkg.go.dev/goforj.dev/mail"><img src="https://pkg.go.dev/badge/goforj.dev/mail.svg" alt="Go Reference"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <a href="https://github.com/goforj/mail/actions/workflows/ci.yml"><img src="https://github.com/goforj/mail/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://golang.org"><img src="https://img.shields.io/badge/go-1.24+-blue?logo=go" alt="Go version"></a>
@@ -46,7 +46,7 @@
 ## Installation
 
 ```bash
-go get github.com/goforj/mail
+go get goforj.dev/mail
 ```
 
 ## Quick Start
@@ -61,8 +61,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 )
 
 // main records a welcome email locally.
@@ -94,8 +94,8 @@ import (
 	"context"
 	"log"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsmtp"
 )
 
 func main() {

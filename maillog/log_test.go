@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/maillog"
+	"goforj.dev/mail"
+	"goforj.dev/mail/maillog"
 )
 
 // TestMailerWritesJSONLogEntry ensures log delivery emits structured metadata without message bodies by default.

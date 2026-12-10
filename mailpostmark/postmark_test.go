@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailpostmark"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailpostmark"
 )
 
 // TestNewRequiresServerToken ensures Postmark cannot be constructed without authentication.

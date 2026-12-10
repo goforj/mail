@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestAPIErrorAndHelpers ensures Postmark failures retain status, request identity, and unwrap behavior.

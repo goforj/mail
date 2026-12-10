@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailfake"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailfake"
 )
 
 // TestBuilderFluentMethodsPopulateMessage ensures fluent setters populate every portable message field.

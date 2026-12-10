@@ -1,5 +1,5 @@
-module github.com/goforj/mail/docs
+module goforj.dev/mail/docs
 
 go 1.24.0
 
-replace github.com/goforj/mail => ./..
+replace goforj.dev/mail => ./..

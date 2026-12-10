@@ -1,3 +1,3 @@
-module github.com/goforj/mail
+module goforj.dev/mail
 
 go 1.24.0

@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // Driver writes each sent message as one JSON log record.

@@ -204,8 +204,8 @@ func collectPackageCoverage(root string) ([]packageCoverage, error) {
 // packageLabelForCoverageFile maps profile import paths into stable user-facing package labels.
 func packageLabelForCoverageFile(file string) string {
 	const (
-		rootPrefix = "github.com/goforj/mail/"
-		sesPrefix  = "github.com/goforj/mail/mailses/"
+		rootPrefix = "goforj.dev/mail/"
+		sesPrefix  = "goforj.dev/mail/mailses/"
 	)
 	switch {
 	case strings.HasPrefix(file, sesPrefix):
@@ -230,7 +230,7 @@ func packageLabelForCoverageFile(file string) string {
 		default:
 			return "mail"
 		}
-	case strings.HasPrefix(file, "github.com/goforj/mail"):
+	case strings.HasPrefix(file, "goforj.dev/mail"):
 		return "mail"
 	default:
 		return filepath.Dir(file)

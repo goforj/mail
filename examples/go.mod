@@ -1,10 +1,10 @@
-module github.com/goforj/mail/examples
+module goforj.dev/mail/examples
 
 go 1.24.0
 
 require (
-	github.com/goforj/mail v0.3.2
-	github.com/goforj/mail/mailses v0.0.0
+	goforj.dev/mail v0.4.0
+	goforj.dev/mail/mailses v0.0.0
 )
 
 require (
@@ -25,6 +25,6 @@ require (
 	github.com/aws/smithy-go v1.28.9 // indirect
 )
 
-replace github.com/goforj/mail => ./..
+replace goforj.dev/mail => ./..
 
-replace github.com/goforj/mail/mailses => ../mailses
+replace goforj.dev/mail/mailses => ../mailses

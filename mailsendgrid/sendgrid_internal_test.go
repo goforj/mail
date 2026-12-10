@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
+	"goforj.dev/mail"
 )
 
 // TestAPIErrorAndEarlyBranches ensures SendGrid diagnostics, validation, and cancellation preserve their distinct errors.

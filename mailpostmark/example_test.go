@@ -3,7 +3,7 @@ package mailpostmark_test
 import (
 	"fmt"
 
-	"github.com/goforj/mail/mailpostmark"
+	"goforj.dev/mail/mailpostmark"
 )
 
 // ExampleNew demonstrates constructing a Postmark driver from its configuration.

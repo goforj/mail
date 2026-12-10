@@ -3,7 +3,7 @@ package mailmailgun_test
 import (
 	"fmt"
 
-	"github.com/goforj/mail/mailmailgun"
+	"goforj.dev/mail/mailmailgun"
 )
 
 // ExampleNew demonstrates constructing a Mailgun driver from its configuration.

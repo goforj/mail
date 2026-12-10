@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goforj/mail"
-	"github.com/goforj/mail/mailsmtp"
+	"goforj.dev/mail"
+	"goforj.dev/mail/mailsmtp"
 )
 
 // TestRenderMultipartAlternative ensures text and HTML bodies render as standards-compliant alternatives.
