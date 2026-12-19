@@ -14,8 +14,6 @@ import (
 	"io"
 	"math/big"
 	"net"
-	"os"
-	"path/filepath"
 	"strings"
 	"sync"
 	"testing"
@@ -109,27 +107,17 @@ func TestDriverSendOverPlainSMTP(t *testing.T) {
 // TestDriverSendOverImplicitTLS ensures direct TLS validates the configured server and still completes delivery.
 func TestDriverSendOverImplicitTLS(t *testing.T) {
 	capture := &smtpCapture{}
-	tlsConfig, caPath := sharedTestTLSConfig(t)
-	previous := os.Getenv("SSL_CERT_FILE")
-	if err := os.Setenv("SSL_CERT_FILE", caPath); err != nil {
-		t.Fatalf("set SSL_CERT_FILE: %v", err)
-	}
-	t.Cleanup(func() {
-		if previous == "" {
-			_ = os.Unsetenv("SSL_CERT_FILE")
-			return
-		}
-		_ = os.Setenv("SSL_CERT_FILE", previous)
-	})
+	tlsConfig, clientTLS := sharedTestTLSConfig(t)
 
 	addr := startSMTPServer(t, capture, tlsConfig)
 
 	driver, err := mailsmtp.New(mailsmtp.Config{
-		Host:     "localhost",
-		Port:     addr.Port,
-		Username: "user",
-		Password: "pass",
-		ForceTLS: true,
+		Host:      "localhost",
+		Port:      addr.Port,
+		Username:  "user",
+		Password:  "pass",
+		ForceTLS:  true,
+		TLSConfig: clientTLS,
 	})
 	if err != nil {
 		t.Fatalf("New() error = %v", err)
@@ -159,24 +147,13 @@ func TestDriverSendOverImplicitTLS(t *testing.T) {
 // TestDriverSendUpgradesWithSTARTTLS ensures opportunistic plaintext is upgraded before authentication or message transfer.
 func TestDriverSendUpgradesWithSTARTTLS(t *testing.T) {
 	capture := &smtpCapture{}
-	serverTLS, caPath := sharedTestTLSConfig(t)
-	caPEM, err := os.ReadFile(caPath)
-	if err != nil {
-		t.Fatalf("read test CA: %v", err)
-	}
-	roots := x509.NewCertPool()
-	if !roots.AppendCertsFromPEM(caPEM) {
-		t.Fatal("append test CA")
-	}
+	serverTLS, clientTLS := sharedTestTLSConfig(t)
 	addr := startSTARTTLSServer(t, capture, serverTLS)
 
 	driver, err := mailsmtp.New(mailsmtp.Config{
-		Host: "127.0.0.1",
-		Port: addr.Port,
-		TLSConfig: &tls.Config{
-			ServerName: "localhost",
-			RootCAs:    roots,
-		},
+		Host:      "127.0.0.1",
+		Port:      addr.Port,
+		TLSConfig: clientTLS,
 	})
 	if err != nil {
 		t.Fatalf("New() error = %v", err)
@@ -243,18 +220,7 @@ func TestDriverSendReturnsContextCancellationWhileWaitingForServer(t *testing.T)
 
 // TestDriverSendOverImplicitTLSFailures ensures certificate and connection failures retain actionable transport errors.
 func TestDriverSendOverImplicitTLSFailures(t *testing.T) {
-	tlsConfig, caPath := sharedTestTLSConfig(t)
-	previous := os.Getenv("SSL_CERT_FILE")
-	if err := os.Setenv("SSL_CERT_FILE", caPath); err != nil {
-		t.Fatalf("set SSL_CERT_FILE: %v", err)
-	}
-	t.Cleanup(func() {
-		if previous == "" {
-			_ = os.Unsetenv("SSL_CERT_FILE")
-			return
-		}
-		_ = os.Setenv("SSL_CERT_FILE", previous)
-	})
+	tlsConfig, clientTLS := sharedTestTLSConfig(t)
 
 	tests := []struct {
 		name string
@@ -274,11 +240,12 @@ func TestDriverSendOverImplicitTLSFailures(t *testing.T) {
 			addr := startSMTPServer(t, capture, tlsConfig)
 
 			driver, err := mailsmtp.New(mailsmtp.Config{
-				Host:     "localhost",
-				Port:     addr.Port,
-				Username: "user",
-				Password: "pass",
-				ForceTLS: true,
+				Host:      "localhost",
+				Port:      addr.Port,
+				Username:  "user",
+				Password:  "pass",
+				ForceTLS:  true,
+				TLSConfig: clientTLS,
 			})
 			if err != nil {
 				t.Fatalf("New() error = %v", err)
@@ -528,14 +495,14 @@ func testTLSConfig(t *testing.T) (*tls.Config, []byte) {
 }
 
 // sharedTestTLSConfig amortizes key generation without weakening certificate verification in individual tests.
-func sharedTestTLSConfig(t *testing.T) (*tls.Config, string) {
+func sharedTestTLSConfig(t *testing.T) (*tls.Config, *tls.Config) {
 	t.Helper()
 	sharedTLSOnce.Do(func() {
 		sharedTLSConfig, sharedTLSCAPEM = testTLSConfig(t)
 	})
-	caPath := filepath.Join(t.TempDir(), "ca.pem")
-	if err := os.WriteFile(caPath, sharedTLSCAPEM, 0o644); err != nil {
-		t.Fatalf("write ca cert: %v", err)
+	roots := x509.NewCertPool()
+	if !roots.AppendCertsFromPEM(sharedTLSCAPEM) {
+		t.Fatal("append test CA")
 	}
-	return sharedTLSConfig, caPath
+	return sharedTLSConfig, &tls.Config{ServerName: "localhost", RootCAs: roots, MinVersion: tls.VersionTLS12}
 }

@@ -17,12 +17,12 @@
 <!-- goforj:release-badges:end -->
   <a href="https://codecov.io/gh/goforj/mail"><img src="https://codecov.io/gh/goforj/mail/graph/badge.svg?token=PJJVA66P5X" alt="Codecov"></a>
 <!-- test-count:embed:start -->
-<img src="https://img.shields.io/badge/unit_tests-118-brightgreen" alt="Unit tests (executed count)">
+<img src="https://img.shields.io/badge/unit_tests-119-brightgreen" alt="Unit tests (executed count)">
 <!-- test-count:embed:end -->
 <!-- package-coverage:embed:start -->
 <br>
 <img src="https://img.shields.io/badge/mail-95.2%25-4c9a2a" alt="mail coverage">
-<img src="https://img.shields.io/badge/mailfake-91.2%25-4c9a2a" alt="mailfake coverage">
+<img src="https://img.shields.io/badge/mailfake-95.0%25-4c9a2a" alt="mailfake coverage">
 <img src="https://img.shields.io/badge/maillog-86.1%25-4c9a2a" alt="maillog coverage">
 <img src="https://img.shields.io/badge/mailmailgun-83.7%25-4c9a2a" alt="mailmailgun coverage">
 <img src="https://img.shields.io/badge/mailpostmark-91.3%25-4c9a2a" alt="mailpostmark coverage">
@@ -265,7 +265,7 @@ Throughput is the reciprocal of median send latency for a serial client, not a c
 | **SES** | [mailses.Driver.Send](#mailses-driver-send) · [mailses.New](#mailses-new) |
 | **SMTP** | [mailsmtp.Driver.Send](#mailsmtp-driver-send) · [mailsmtp.New](#mailsmtp-new) · [mailsmtp.Render](#mailsmtp-render) |
 | **SendGrid** | [mailsendgrid.Driver.Send](#mailsendgrid-driver-send) · [mailsendgrid.New](#mailsendgrid-new) · [mailsendgrid.ResponseError.Error](#mailsendgrid-responseerror-error) |
-| **Testing** | [mailfake.Driver.Last](#mailfake-driver-last) · [mailfake.Driver.Messages](#mailfake-driver-messages) · [mailfake.Driver.Reset](#mailfake-driver-reset) · [mailfake.Driver.Send](#mailfake-driver-send) · [mailfake.Driver.SentCount](#mailfake-driver-sentcount) · [mailfake.Driver.SetError](#mailfake-driver-seterror) · [mailfake.New](#mailfake-new) |
+| **Testing** | [mailfake.Driver.Last](#mailfake-driver-last) · [mailfake.Driver.Messages](#mailfake-driver-messages) · [mailfake.Driver.RequireAttachment](#mailfake-driver-requireattachment) · [mailfake.Driver.RequireCount](#mailfake-driver-requirecount) · [mailfake.Driver.RequireMessage](#mailfake-driver-requiremessage) · [mailfake.Driver.RequireSentTo](#mailfake-driver-requiresentto) · [mailfake.Driver.RequireSubject](#mailfake-driver-requiresubject) · [mailfake.Driver.Reset](#mailfake-driver-reset) · [mailfake.Driver.Send](#mailfake-driver-send) · [mailfake.Driver.SentCount](#mailfake-driver-sentcount) · [mailfake.Driver.SetError](#mailfake-driver-seterror) · [mailfake.New](#mailfake-new) |
 
 
 ## API Reference
@@ -1070,6 +1070,27 @@ _ = mail.New(fake).Send(context.Background(), mail.Message{
 fmt.Println(len(fake.Messages()))
 // 1
 ```
+
+#### <a id="mailfake-driver-requireattachment"></a>mailfake.Driver.RequireAttachment
+
+RequireAttachment checks for an attachment with the given filename.
+
+#### <a id="mailfake-driver-requirecount"></a>mailfake.Driver.RequireCount
+
+RequireCount stops the test unless exactly want messages were accepted.
+
+#### <a id="mailfake-driver-requiremessage"></a>mailfake.Driver.RequireMessage
+
+RequireMessage checks several properties on the same accepted message.
+The predicate runs on snapshots outside the driver lock.
+
+#### <a id="mailfake-driver-requiresentto"></a>mailfake.Driver.RequireSentTo
+
+RequireSentTo checks for an exact To address, excluding Cc and Bcc.
+
+#### <a id="mailfake-driver-requiresubject"></a>mailfake.Driver.RequireSubject
+
+RequireSubject checks for an exact subject without printing it.
 
 #### <a id="mailfake-driver-reset"></a>mailfake.Driver.Reset
 
