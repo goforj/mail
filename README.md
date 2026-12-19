@@ -1075,22 +1075,97 @@ fmt.Println(len(fake.Messages()))
 
 RequireAttachment checks for an attachment with the given filename.
 
+```go
+outbox := mailfake.New()
+err := mail.New(outbox).Message().
+	From("billing@example.com", "Billing").
+	To("alice@example.com", "Alice").
+	Subject("Your invoice").
+	Text("Total due: $42").
+	Attach("invoice.txt", "text/plain", []byte("Total due: $42")).
+	Send(t.Context())
+if err != nil {
+	t.Fatal(err)
+}
+outbox.RequireAttachment(t, "invoice.txt")
+```
+
 #### <a id="mailfake-driver-requirecount"></a>mailfake.Driver.RequireCount
 
-RequireCount stops the test unless exactly want messages were accepted.
+RequireCount stops the test if the number of accepted messages differs from want.
+
+```go
+outbox := mailfake.New()
+offline := errors.New("offline")
+outbox.SetError(offline)
+err := mail.New(outbox).Message().
+	From("billing@example.com", "Billing").
+	To("alice@example.com", "Alice").
+	Subject("Your invoice").
+	Text("Total due: $42").
+	Send(t.Context())
+if !errors.Is(err, offline) {
+	t.Fatalf("send = %v, want offline", err)
+}
+outbox.RequireCount(t, 0)
+```
 
 #### <a id="mailfake-driver-requiremessage"></a>mailfake.Driver.RequireMessage
 
 RequireMessage checks several properties on the same accepted message.
 The predicate runs on snapshots outside the driver lock.
 
+```go
+outbox := mailfake.New()
+err := mail.New(outbox).Message().
+	From("billing@example.com", "Billing").
+	To("alice@example.com", "Alice").
+	Subject("Your invoice").
+	Text("Total due: $42").
+	Send(t.Context())
+if err != nil {
+	t.Fatal(err)
+}
+outbox.RequireMessage(t, func(m mail.Message) bool {
+	return m.Subject == "Your invoice" && len(m.To) == 1 && m.To[0].Email == "alice@example.com"
+})
+```
+
 #### <a id="mailfake-driver-requiresentto"></a>mailfake.Driver.RequireSentTo
 
 RequireSentTo checks for an exact To address, excluding Cc and Bcc.
 
+```go
+outbox := mailfake.New()
+err := mail.New(outbox).Message().
+	From("billing@example.com", "Billing").
+	To("alice@example.com", "Alice").
+	Subject("Your invoice").
+	Text("Total due: $42").
+	Send(t.Context())
+if err != nil {
+	t.Fatal(err)
+}
+outbox.RequireSentTo(t, "alice@example.com")
+```
+
 #### <a id="mailfake-driver-requiresubject"></a>mailfake.Driver.RequireSubject
 
 RequireSubject checks for an exact subject without printing it.
+
+```go
+outbox := mailfake.New()
+err := mail.New(outbox).Message().
+	From("billing@example.com", "Billing").
+	To("alice@example.com", "Alice").
+	Subject("Your invoice").
+	Text("Total due: $42").
+	Send(t.Context())
+if err != nil {
+	t.Fatal(err)
+}
+outbox.RequireSubject(t, "Your invoice")
+```
 
 #### <a id="mailfake-driver-reset"></a>mailfake.Driver.Reset
 

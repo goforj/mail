@@ -261,6 +261,11 @@ func collectExamplesFromDir(out map[string]*FuncDoc, dir, importPath, slugPrefix
 					ImportPath: importPath,
 					Examples:   extractExamples(fset, fn.Doc),
 				}
+				if slugPrefix == "mailfake" && strings.HasPrefix(item.Name, "Require") {
+					if len(item.Examples) == 0 || !strings.Contains(item.Examples[0].Code, "."+item.Name+"(") {
+						return fmt.Errorf("mailfake.%s needs a test example that calls the assertion", item.Name)
+					}
+				}
 				if len(item.Examples) == 0 {
 					continue
 				}
@@ -394,6 +399,11 @@ func writeExample(examplesDir string, fd *FuncDoc) error {
 
 	example := fd.Examples[0]
 	imports := inferImports(example.Code, fd.ImportPath)
+	isTest := strings.HasSuffix(fd.ImportPath, "/mailfake") && strings.HasPrefix(fd.Name, "Require")
+	if isTest {
+		imports = append(imports, "testing")
+		sort.Strings(imports)
+	}
 
 	var buf bytes.Buffer
 	buf.WriteString("package main\n\n")
@@ -404,14 +414,21 @@ func writeExample(examplesDir string, fd *FuncDoc) error {
 		}
 		buf.WriteString(")\n\n")
 	}
-	buf.WriteString("// main keeps this example executable so API drift fails during compilation.\n")
-	buf.WriteString("func main() {\n")
+	filename := "main.go"
+	if isTest {
+		filename = "example_test.go"
+		fmt.Fprintf(&buf, "// Test%s demonstrates the assertion with a real test runner.\n", fd.Name)
+		fmt.Fprintf(&buf, "func Test%s(t *testing.T) {\n", fd.Name)
+	} else {
+		buf.WriteString("// main keeps this example executable so API drift fails during compilation.\n")
+		buf.WriteString("func main() {\n")
+	}
 	for _, line := range strings.Split(example.Code, "\n") {
 		buf.WriteString("\t" + line + "\n")
 	}
 	buf.WriteString("}\n")
 
-	return os.WriteFile(filepath.Join(dir, "main.go"), buf.Bytes(), 0o644)
+	return os.WriteFile(filepath.Join(dir, filename), buf.Bytes(), 0o644)
 }
 
 // inferImports derives a sorted minimal import set so generated examples compile and remain stable.
