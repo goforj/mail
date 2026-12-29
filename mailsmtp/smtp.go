@@ -209,7 +209,10 @@ func (m *Driver) send(ctx context.Context, addr, from string, recipients []strin
 	if err := writer.Close(); err != nil {
 		return err
 	}
-	return client.Quit()
+	// Closing DATA confirmed acceptance. Reporting a QUIT failure as a
+	// send failure could cause callers to submit the same message again.
+	_ = client.Quit()
+	return nil
 }
 
 // auth returns nil for anonymous SMTP and otherwise defers credential policy to net/smtp.

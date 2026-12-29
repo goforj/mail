@@ -17,7 +17,7 @@
 <!-- goforj:release-badges:end -->
   <a href="https://codecov.io/gh/goforj/mail"><img src="https://codecov.io/gh/goforj/mail/graph/badge.svg?token=PJJVA66P5X" alt="Codecov"></a>
 <!-- test-count:embed:start -->
-<img src="https://img.shields.io/badge/unit_tests-119-brightgreen" alt="Unit tests (executed count)">
+<img src="https://img.shields.io/badge/unit_tests-122-brightgreen" alt="Unit tests (executed count)">
 <!-- test-count:embed:end -->
 <!-- package-coverage:embed:start -->
 <br>
@@ -29,7 +29,7 @@
 <img src="https://img.shields.io/badge/mailresend-94.6%25-4c9a2a" alt="mailresend coverage">
 <img src="https://img.shields.io/badge/mailsendgrid-96.1%25-4c9a2a" alt="mailsendgrid coverage">
 <img src="https://img.shields.io/badge/mailses-93.0%25-4c9a2a" alt="mailses coverage">
-<img src="https://img.shields.io/badge/mailsmtp-88.4%25-4c9a2a" alt="mailsmtp coverage">
+<img src="https://img.shields.io/badge/mailsmtp-88.9%25-4c9a2a" alt="mailsmtp coverage">
 <!-- package-coverage:embed:end -->
 
 </p>
@@ -231,14 +231,14 @@ Throughput is the reciprocal of median send latency for a serial client, not a c
 
 | Driver | Send return | Bytes/op | Allocs/op |
 | :-- | --: | --: | --: |
-| Fake | 5.01 µs | 9,450 | 30 |
-| Log | 10.46 µs | 10,192 | 34 |
-| Mailgun | 52.05 µs | 27,415 | 222 |
-| Postmark | 60.59 µs | 33,428 | 115 |
-| Resend | 63.41 µs | 33,300 | 112 |
-| SendGrid | 67.25 µs | 32,913 | 103 |
-| SES | 212.45 µs | 106,251 | 610 |
-| SMTP | 4.70 ms | 58,851 | 316 |
+| Fake | 2.80 µs | 9,450 | 30 |
+| Log | 4.23 µs | 10,192 | 34 |
+| Mailgun | 51.96 µs | 27,415 | 222 |
+| SendGrid | 54.19 µs | 32,913 | 103 |
+| Postmark | 56.55 µs | 33,428 | 115 |
+| Resend | 58.09 µs | 33,300 | 112 |
+| SES | 106.27 µs | 106,249 | 610 |
+| SMTP | 3.47 ms | 58,850 | 316 |
 
 </details>
 
