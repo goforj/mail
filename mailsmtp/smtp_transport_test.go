@@ -32,6 +32,8 @@ type smtpCapture struct {
 	failMail   bool
 	failRCPT   bool
 	failData   bool
+	rejectBody bool
+	dropQuit   bool
 }
 
 var (
@@ -347,8 +349,15 @@ func startSMTPServer(t *testing.T, capture *smtpCapture, tlsConfig *tls.Config) 
 					data.WriteString(part)
 				}
 				capture.setData(data.String())
+				if capture.rejectBody {
+					writeLine("554 message rejected")
+					return
+				}
 				writeLine("250 queued")
 			case line == "QUIT":
+				if capture.dropQuit {
+					return
+				}
 				writeLine("221 bye")
 				return
 			default:
@@ -505,4 +514,35 @@ func sharedTestTLSConfig(t *testing.T) (*tls.Config, *tls.Config) {
 		t.Fatal("append test CA")
 	}
 	return sharedTLSConfig, &tls.Config{ServerName: "localhost", RootCAs: roots, MinVersion: tls.VersionTLS12}
+}
+
+// TestSendAcceptanceBoundary distinguishes a rejected message from a lost QUIT reply.
+func TestSendAcceptanceBoundary(t *testing.T) {
+	for _, tc := range []struct {
+		name       string
+		rejectBody bool
+	}{
+		{"accepted without QUIT reply", false},
+		{"rejected after body", true},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			addr := startSMTPServer(t, &smtpCapture{rejectBody: tc.rejectBody, dropQuit: true}, nil)
+			driver, err := mailsmtp.New(mailsmtp.Config{Host: "127.0.0.1", Port: addr.Port})
+			if err != nil {
+				t.Fatal(err)
+			}
+			err = driver.Send(t.Context(), mail.Message{
+				From:    &mail.Recipient{Email: "sender@example.com"},
+				To:      []mail.Recipient{{Email: "recipient@example.com"}},
+				Subject: "Receipt", Text: "Order confirmed",
+			})
+			if tc.rejectBody {
+				if err == nil || !strings.Contains(err.Error(), "554") {
+					t.Fatalf("expected final DATA rejection, got %v", err)
+				}
+			} else if err != nil {
+				t.Fatalf("server accepted message, got %v", err)
+			}
+		})
+	}
 }
